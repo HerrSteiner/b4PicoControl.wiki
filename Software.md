@@ -1,0 +1,1 @@
+Provided is a granular synthesizer patch for Pure Data. To run it, you need b4PicoGrain.pd which is the main file, plus the abstraction vuProcessor.pd, which needs to be in the same directory along the main file. Connect the controller before you start PD and then chose it in the Midisettings. Then load b4PicoGrain.pd.
